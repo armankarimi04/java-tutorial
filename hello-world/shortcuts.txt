@@ -1,0 +1,13 @@
+psvm
+sout
+fori
+
+4 principles of oop
+Abstraction: Shows only the neccessary features of an object
+Encapsulation: Hides internal data and mechanicms through excess methods (?)
+Inheritance: Allows classes to inherit properties and methods
+Polymorphism: Allows us to use a common interface to interact with different object types
+
+
+in vscode:
+enter ctrl+. to access constructors menu (helps generate boilerplate code)

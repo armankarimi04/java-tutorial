@@ -1,0 +1,77 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Hello",
+            "request": "launch",
+            "mainClass": "Hello",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "employee.Main",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "MethodParams",
+            "request": "launch",
+            "mainClass": "MethodParams",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "Methods",
+            "request": "launch",
+            "mainClass": "Methods",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "MultiDimensionalArrays",
+            "request": "launch",
+            "mainClass": "MultiDimensionalArrays",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "LargestNumber",
+            "request": "launch",
+            "mainClass": "LargestNumber",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "AccessArrays",
+            "request": "launch",
+            "mainClass": "AccessArrays",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "ShoppingCart",
+            "request": "launch",
+            "mainClass": "ShoppingCart",
+            "projectName": "java-basics_d94be194"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
